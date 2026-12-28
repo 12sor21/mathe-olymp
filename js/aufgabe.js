@@ -91,6 +91,8 @@
     var html = '<div class="stages">' +
       '<p class="stages__intro">' +
       'In drei Stufen — so viel aufdecken, wie man wirklich braucht.</p>' +
+      '<p class="stages__ki">Diese Lösung hat eine KI geschrieben (Claude) und kann Fehler enthalten. ' +
+      '<a href="ueber.html#ki">Mehr dazu</a></p>' +
       stufen.map(function (s) {
         return '<details class="stage" id="stufe-' + s.n + '">' +
           '<summary><span class="stage__step">' + s.n + '</span>' +
@@ -139,7 +141,7 @@
           '<div><dt>Schwierigkeit</dt><dd>' + B.schwierigkeit(a.schwierigkeit) + '</dd></div>' +
         '</dl>' +
       '</div>' +
-      '<p class="muted">Die Lösung ist eigenständig ausgearbeitet, nicht die offizielle Musterlösung.</p>' +
+      '<p class="muted">Nicht die offizielle Musterlösung.</p>' +
       '<p class="muted"><kbd>T</kbd> Thema wechseln · <kbd>/</kbd> Suche · Strg+P druckt die Lösung mit allen Stufen.</p>' +
     '</aside>';
   }

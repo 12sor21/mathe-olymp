@@ -33,6 +33,9 @@ def main():
     if not all(werte.values()):
         print("Abgebrochen: Alle vier Angaben werden gebraucht. Nichts geändert.")
         return 1
+    if not re.match(r"\d{4,5}\s+[^\W\d]", werte["ort"]):
+        print("Abgebrochen: Bei „PLZ und Ort“ fehlt die Postleitzahl oder der Ort. Nichts geändert.")
+        return 1
     if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", werte["email"]):
         print("Abgebrochen: Das ist keine E-Mail-Adresse. Nichts geändert.")
         return 1

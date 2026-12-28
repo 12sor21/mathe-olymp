@@ -1,8 +1,11 @@
 # Mathe Olymp — öffentliche Fassung
 
-Eigene Lösungen zu 484 Aufgaben der deutschen Mathematik-Olympiade
+Lösungen zu 484 Aufgaben der deutschen Mathematik-Olympiade
 (Klassenstufen 11 und 12, 48. bis 65. Olympiade), jede in drei Stufen: Hinweis,
 Ansatz, vollständige Lösung.
+
+**Die Lösungen hat eine KI geschrieben** (Claude von Anthropic, überwiegend Opus 5.5).
+Sie können Fehler enthalten und sind nicht die offiziellen Musterlösungen.
 
 **Aufgabentexte und Originalblätter sind nicht enthalten.** Jede Lösung verlinkt
 das passende Blatt im offiziellen Aufgabenarchiv des Mathematik-Olympiaden e. V.
@@ -26,7 +29,7 @@ python -m http.server 8142
 | `runden.html`, `ueber.html` | Wettbewerb, Projekt, Rechte und Quellen |
 | `impressum.html`, `datenschutz.html` | Rechtsseiten; Angaben eintragen, siehe unten |
 | `data/aufgaben.js` | Alle Inhalte als `window.MO_DATEN`, erzeugt |
-| `abb/` | Eigene Figuren zu den Lösungen, erzeugt |
+| `abb/` | Figuren zu den Lösungen, erzeugt |
 | `tools/oeffentlich_bauen.py` | Erzeugt `data/` und `abb/` aus der lokalen Vollversion |
 | `vendor/` | KaTeX und Latin Modern, jeweils mit Lizenztext |
 

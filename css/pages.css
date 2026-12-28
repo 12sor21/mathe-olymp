@@ -477,6 +477,8 @@
 .stages { margin-top: var(--sp-7); border-bottom: 1px solid var(--rule-strong); }
 .stages__intro { margin-bottom: var(--sp-3); color: var(--ink-muted); }
 
+.stages__ki { margin-bottom: var(--sp-4); font-size: var(--step--1); color: var(--ink-muted); }
+
 .stage { border-top: 1px solid var(--rule-strong); }
 
 .stage > summary {
