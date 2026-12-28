@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Mathe Olymp — Design-Tokens
+   Papier, blaue Tinte und eine Medaille. Vier Runden = drei Tintenstufen
+   plus Gold. Schrift der Mathematik: Latin Modern, passend zu KaTeX.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* --- Flächen ---------------------------------------------------------- */
+  --paper:        #f4f2ec;  /* Seitenhintergrund, warmes Papier */
+  --paper-sunk:   #ebe8df;  /* eingelassene Flächen */
+  --surface:      #fffefa;  /* Blätter, Listen, Felder */
+  --surface-hi:   #f8f6ef;  /* Hover auf Zeilen */
+
+  /* --- Tinte ------------------------------------------------------------ */
+  --ink:          #151a2e;
+  --ink-body:     #2c3246;
+  --ink-muted:    #555c70;
+  --ink-faint:    #666d80;
+
+  /* --- Linien ----------------------------------------------------------- */
+  --rule:         #dedacd;
+  --rule-strong:  #c4bdab;
+
+  /* --- Akzent: Königsblau ------------------------------------------------ */
+  --accent:       #233f94;
+  --accent-hi:    #182d70;
+  --accent-soft:  #e3e7f3;
+  --accent-line:  #a9b5da;
+  --on-accent:    #ffffff;
+
+  /* --- Medaille: nur im Zeichen und für die Bundesrunde ------------------ */
+  --gold:         #cf9527;
+
+  /* --- Zeichen ----------------------------------------------------------- */
+  --logo-m:       #1b2f6e;
+  --logo-o:       var(--gold);
+
+  /* --- Zustände --------------------------------------------------------- */
+  --ok:           #2c6e52;
+  --ok-soft:      #e4eee7;
+  --warn:         #85600f;
+  --warn-soft:    #f5ecd4;
+
+  /* --- Die vier Runden: Tinte wird dichter, der Gipfel ist Gold ---------- */
+  --r1: #a9bde4;  --r1-on: #151a2e;   /* Schulrunde     */
+  --r2: #6a8bcf;  --r2-on: #151a2e;   /* Regionalrunde  */
+  --r3: #2a459c;  --r3-on: #ffffff;   /* Landesrunde    */
+  --r4: #cf9527;  --r4-on: #151a2e;   /* Bundesrunde    */
+
+  /* --- Fußzeile ----------------------------------------------------------- */
+  --foot:         #151a2e;
+  --foot-text:    #c3c8d8;
+  --foot-head:    #ffffff;
+  --foot-rule:    #30374f;
+
+  /* --- Schrift ---------------------------------------------------------- */
+  --font-display: "MO Display", "Latin Modern Roman", "Computer Modern", Cambria, Georgia, serif;
+  --font-text:    "MO Text", "Latin Modern Roman", "Computer Modern", Cambria, Georgia, serif;
+  --font-body:    "Segoe UI Variable Text", "Segoe UI", -apple-system,
+                  BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono:    "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
+  --font-math:    "MO Text", "Cambria Math", "Latin Modern Math", Cambria, Georgia, serif;
+
+  --step--1:  0.875rem;
+  --step-0:   1rem;
+  --step-1:   clamp(1.13rem, 1.08rem + 0.25vw, 1.25rem);
+  --step-2:   clamp(1.45rem, 1.32rem + 0.60vw, 1.80rem);
+  --step-3:   clamp(2.00rem, 1.65rem + 1.55vw, 2.90rem);
+  --step-4:   clamp(2.70rem, 1.90rem + 3.40vw, 4.75rem);
+
+  /* --- Raster ----------------------------------------------------------- */
+  --sp-1: 0.25rem;  --sp-2: 0.5rem;   --sp-3: 0.75rem;  --sp-4: 1rem;
+  --sp-5: 1.5rem;   --sp-6: 2rem;     --sp-7: 3rem;     --sp-8: 4.5rem;
+  --sp-9: 5.75rem;
+
+  --measure:   64ch;
+  --page:      1180px;
+  --page-slim: 860px;
+  --rail:      248px;
+
+  --radius-s:  3px;
+  --radius:    5px;
+  --radius-l:  6px;
+
+  --shadow-sheet: 0 1px 2px rgba(21, 26, 46, .06), 0 18px 40px -24px rgba(21, 26, 46, .28);
+  --shadow-l:     0 24px 48px -20px rgba(21, 26, 46, .3);
+
+  --ease:      cubic-bezier(.2, .7, .3, 1);
+  --dur:       160ms;
+
+  --header-h:  68px;
+}
+
+/* --- Dunkel -------------------------------------------------------------- */
+:root[data-theme="dark"] {
+  --paper: #11141f;      --paper-sunk: #0c0f18;
+  --surface: #191d2b;    --surface-hi: #202536;
+  --ink: #f1f2f6;        --ink-body: #cdd2e0;
+  --ink-muted: #98a0b5;  --ink-faint: #858da3;
+  --rule: #2a3043;       --rule-strong: #434b63;
+  --accent: #a3b9f5;     --accent-hi: #c3d1fa;
+  --accent-soft: #222b47; --accent-line: #4a5a8c; --on-accent: #0d101a;
+  --gold: #e0ad4a;       --logo-m: #e9ecf6;
+  --ok: #6cc49c;         --ok-soft: #17261f;
+  --warn: #dcb052;       --warn-soft: #292312;
+  --r1: #465a94;  --r1-on: #ffffff;
+  --r2: #6f8dd6;  --r2-on: #0d101a;
+  --r3: #bccdf9;  --r3-on: #0d101a;
+  --r4: #e0ad4a;  --r4-on: #0d101a;
+  --foot: #0c0f18;       --foot-text: #98a0b5;  --foot-rule: #2a3043;
+  --shadow-sheet: 0 18px 40px -24px rgba(0, 0, 0, .8);
+  --shadow-l:     0 24px 48px -20px rgba(0, 0, 0, .8);
+}
+
+/* Dieselben Werte für alle, die nichts gewählt haben und dunkel eingestellt sind. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #11141f;      --paper-sunk: #0c0f18;
+    --surface: #191d2b;    --surface-hi: #202536;
+    --ink: #f1f2f6;        --ink-body: #cdd2e0;
+    --ink-muted: #98a0b5;  --ink-faint: #858da3;
+    --rule: #2a3043;       --rule-strong: #434b63;
+    --accent: #a3b9f5;     --accent-hi: #c3d1fa;
+    --accent-soft: #222b47; --accent-line: #4a5a8c; --on-accent: #0d101a;
+    --gold: #e0ad4a;       --logo-m: #e9ecf6;
+    --ok: #6cc49c;         --ok-soft: #17261f;
+    --warn: #dcb052;       --warn-soft: #292312;
+    --r1: #465a94;  --r1-on: #ffffff;
+    --r2: #6f8dd6;  --r2-on: #0d101a;
+    --r3: #bccdf9;  --r3-on: #0d101a;
+    --r4: #e0ad4a;  --r4-on: #0d101a;
+    --foot: #0c0f18;       --foot-text: #98a0b5;  --foot-rule: #2a3043;
+    --shadow-sheet: 0 18px 40px -24px rgba(0, 0, 0, .8);
+    --shadow-l:     0 24px 48px -20px rgba(0, 0, 0, .8);
+  }
+}
+
+/* Jede Fläche, die zu einer Runde gehört, bekommt ihre Farbe über --rc. */
+[data-runde="1"] { --rc: var(--r1); --rc-on: var(--r1-on); }
+[data-runde="2"] { --rc: var(--r2); --rc-on: var(--r2-on); }
+[data-runde="3"] { --rc: var(--r3); --rc-on: var(--r3-on); }
+[data-runde="4"] { --rc: var(--r4); --rc-on: var(--r4-on); }
