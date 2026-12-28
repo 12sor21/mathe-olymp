@@ -5,7 +5,7 @@ Hierher kommen ausschließlich die eigenen Lösungen; Aufgabentexte, Original-PD
 und nachgezeichnete Aufgabenfiguren bleiben draußen. Statt dessen kennt jede
 Arbeit den Dateinamen ihres Blattes im offiziellen Archiv (Feld "blatt").
 
-    python tools/oeffentlich_bauen.py
+    python tools/oeffentlich_bauen.py [ORDNER DER VOLLVERSION]
 
 Endet mit Code 1, wenn doch etwas Fremdes in die Ausgabe geraten ist.
 """
@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent.parent
-QUELLE = HIER.parent / "mathe-olympiade-web"
+QUELLE = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HIER.parent / "mathe-olympiade-web"
 
 # Figuren, die in der Vollversion unter der Aufgabe stehen, auf dem Originalblatt
 # aber nicht vorkommen: eigene Zeichnungen. Sie wandern an den Anfang der Lösung.
