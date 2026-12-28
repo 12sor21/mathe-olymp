@@ -587,6 +587,8 @@
    derselben Schriftfamilie, deshalb gleich groß. */
 .tex { font-style: normal; }
 .tex .katex { font-size: 1em; }
+/* Die allgemeine Bildregel (max-width: 100%) würde Vektorpfeile auf Breite 0 drücken. */
+.tex .katex svg { max-width: none; }
 .display-math.tex { padding-block: 0; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 .display-math.tex .katex-display { margin: var(--sp-2) 0; }
 
@@ -690,7 +692,8 @@ blockquote { margin-inline: var(--sp-5); color: var(--ink-muted); }
 @media (max-width: 620px) { .logo-karte { grid-template-columns: 1fr; gap: var(--sp-5); } .logo-karte svg { width: 140px; } }
 
 /* Tabelle */
-.table-wrap { overflow-x: auto; }
+/* position: relative hält die unsichtbaren MathML-Texte von KaTeX im Rahmen; sonst wird die Seite zu breit. */
+.table-wrap { position: relative; overflow-x: auto; }
 table.data { width: 100%; border-collapse: collapse; font-size: 0.96rem; }
 table.data th, table.data td {
   padding: var(--sp-3) var(--sp-5) var(--sp-3) 0;
