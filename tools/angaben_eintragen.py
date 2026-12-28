@@ -52,6 +52,9 @@ def main():
     for seite, text in fertig.items():
         (HIER / seite).write_text(text, encoding="utf-8", newline="\n")
         print("Eingetragen:", seite)
+    if not werte["email"].lower().endswith(("@gmail.com", "@googlemail.com")):
+        print("ACHTUNG: datenschutz.html nennt Google als E-Mail-Anbieter. "
+              "Abschnitt „Wenn du mir schreibst“ anpassen.")
     return 0
 
 

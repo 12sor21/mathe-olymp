@@ -51,6 +51,7 @@ Lösungsfiguren vergleicht es nicht mit dem Original: Das bleibt Handarbeit
    in beide Rechtsseiten ein. Gelb markierte Felder sind noch leer.
 2. Der Abschnitt „Aufruf der Seite“ in `datenschutz.html` gilt für GitHub Pages.
    Bei einem anderen Hoster anpassen (Kommentar `HOSTER`).
+   Der Abschnitt zum Postfach gilt für Gmail (Kommentar `E-MAIL-ANBIETER`).
 3. Prüfen, dass keine Angabe mehr leer ist: `python tools/oeffentlich_bauen.py`
    darf „NOCH NICHT VERÖFFENTLICHEN“ nicht mehr melden.
 
