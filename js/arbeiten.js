@@ -52,7 +52,7 @@
       var da = !!vorhanden[r.nr];
       return '<button type="button" class="chip" data-runde="' + r.nr + '" data-runde-filter="' + r.nr + '"' +
         (da ? '' : ' disabled') +
-        ' aria-pressed="false" title="' + B.esc(r.etappe) + '">' +
+        ' aria-pressed="false">' +
         B.esc(r.name) + '</button>';
     }).join('');
 

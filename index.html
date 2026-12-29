@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mathe Olymp — Lösungen zur Mathematik-Olympiade</title>
-<meta name="description" content="Der Weg auf den Olymp: ausführliche, von einer KI geschriebene Lösungen zu Aufgaben der deutschen Mathematik-Olympiade für Klasse 11 und 12 ab der 48. Olympiade, in drei Stufen.">
+<meta name="description" content="Ausführliche, von einer KI geschriebene Lösungen zu Aufgaben der deutschen Mathematik-Olympiade für Klasse 11 und 12 ab der 48. Olympiade, in drei Stufen.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 3 48 48'><style>path{fill:%231b2f6e}@media(prefers-color-scheme:dark){path{fill:%23e9ecf6}}</style><path d='M3 46 V14 H11 L24 35.5 L37 14 H45 V46 H37 V27.6 L24 46 L11 27.6 V46 Z'/><circle cx='24' cy='16.95' r='7.4' fill='%23cf9527'/></svg>">
 <link rel="stylesheet" href="vendor/latin-modern/latin-modern.css">
@@ -28,7 +28,7 @@
       <a class="nav__link" href="index.html">Start</a>
       <a class="nav__link" href="aufgaben.html">Lösungen</a>
       <a class="nav__link" href="arbeiten.html">Aufgabenblätter</a>
-      <a class="nav__link" href="runden.html">Der Aufstieg</a>
+      <a class="nav__link" href="runden.html">Die vier Runden</a>
       <a class="nav__link" href="ueber.html">Über</a>
     </nav>
 
@@ -54,12 +54,11 @@
   <section class="hero">
     <div class="wrap hero__grid">
       <div>
-        <h1>Vier Etappen bis zum Gipfel.</h1>
+        <h1>Lösungen zur Mathematik-Olympiade</h1>
         <p class="lead">
-          Ausführliche Lösungen zur deutschen Mathematik-Olympiade für Klasse 11
-          und 12. Aufgedeckt wird in drei Stufen: erst ein Hinweis, dann der
-          Ansatz, zuletzt der ganze Beweis. Die Aufgabe selbst öffnet sich per
-          Link im offiziellen Archiv.
+          Ausführlich erklärt, für Klasse 11 und 12. Jede Lösung hat drei Stufen:
+          erst ein Hinweis, dann der Ansatz, zuletzt der ganze Beweis. Die
+          Aufgabe selbst öffnet sich per Link im offiziellen Archiv.
         </p>
         <form class="hero__search" action="aufgaben.html" method="get" role="search">
           <input type="hidden" name="v" value="liste">
@@ -88,11 +87,11 @@
     </div>
   </section>
 
-  <!-- ===================================================== Der Aufstieg -->
+  <!-- ===================================================== Die vier Runden -->
   <section class="section section--line">
     <div class="wrap">
       <div class="section-head">
-        <h2>Der Aufstieg</h2>
+        <h2>Die vier Runden</h2>
         <p class="lead">
           Von der Hausaufgabenrunde in der Schule bis zum Bundesfinale. Je höher
           die Runde, desto mehr Lösungen stehen hier.
@@ -143,7 +142,7 @@
       </div>
       <ol class="steps">
         <li><span class="steps__nr" aria-hidden="true">1</span><div><h3>Hinweis</h3>
-          <p>Ein einziger Satz, der die Richtung zeigt und sonst nichts. Oft genügt er schon.</p></div></li>
+          <p>Ein kurzer Tipp, der die Richtung zeigt. Oft genügt er schon.</p></div></li>
         <li><span class="steps__nr" aria-hidden="true">2</span><div><h3>Ansatz</h3>
           <p>Die tragende Idee in wenigen Sätzen: welche Größe man betrachtet, welche Invariante hilft.</p></div></li>
         <li><span class="steps__nr" aria-hidden="true">3</span><div><h3>Vollständige Lösung</h3>
@@ -212,7 +211,7 @@
       <div>
         <h2>Verstehen</h2>
         <ul>
-          <li><a href="runden.html">Die vier Etappen</a></li>
+          <li><a href="runden.html">Die vier Runden</a></li>
           <li><a href="runden.html#nummern">Das Nummernsystem</a></li>
           <li><a href="runden.html#klassenstufen">Klassenstufen</a></li>
         </ul>
@@ -249,7 +248,7 @@ window.MO.laden().then(function (d) {
   var blatt = document.querySelector('[data-blatt]');
   var a = B.findeAufgabe(blatt.dataset.blatt) || d.aufgaben[0];
   var ziel = 'aufgabe.html?nr=' + encodeURIComponent(a.nummer);
-  var stufen = [['Hinweis', a.hinweis, 'ein Satz, mehr nicht'],
+  var stufen = [['Hinweis', a.hinweis, 'ein kurzer Tipp'],
                 ['Ansatz', a.ansatz, 'die Idee ohne Rechnung'],
                 ['Vollständige Lösung', a.loesung, 'der ganze Beweis']];
   blatt.innerHTML =

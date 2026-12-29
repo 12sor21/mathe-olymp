@@ -1,6 +1,6 @@
 /* ==========================================================================
    Mathe Olymp — Design-Tokens
-   Papier, blaue Tinte und eine Medaille. Vier Runden = drei Tintenstufen
+   Papier, blaue Tinte und eine Sonne. Vier Runden = drei Tintenstufen
    plus Gold. Schrift der Mathematik: Latin Modern, passend zu KaTeX.
    ========================================================================== */
 
@@ -30,7 +30,7 @@
   --accent-line:  #a9b5da;
   --on-accent:    #ffffff;
 
-  /* --- Medaille: nur im Zeichen und für die Bundesrunde ------------------ */
+  /* --- Sonne: nur im Zeichen und für die Bundesrunde ------------------ */
   --gold:         #cf9527;
 
   /* --- Zeichen ----------------------------------------------------------- */

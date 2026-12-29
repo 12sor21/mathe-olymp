@@ -80,7 +80,7 @@
 
   function stufenHtml(a) {
     var stufen = [];
-    if (a.hinweis) stufen.push({ n: 1, name: 'Hinweis', hint: 'ein Satz, mehr nicht', inhalt: a.hinweis });
+    if (a.hinweis) stufen.push({ n: 1, name: 'Hinweis', hint: 'ein kurzer Tipp', inhalt: a.hinweis });
     if (a.ansatz)  stufen.push({ n: 2, name: 'Ansatz',  hint: 'die Idee ohne Rechnung', inhalt: a.ansatz });
     if (a.loesung) stufen.push({ n: 3, name: 'Vollständige Lösung', hint: 'der ganze Beweis', inhalt: a.loesung });
 
