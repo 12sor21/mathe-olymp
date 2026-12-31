@@ -4,8 +4,7 @@ Lösungen zu 484 Aufgaben der deutschen Mathematik-Olympiade
 (Klassenstufen 11 und 12, 48. bis 65. Olympiade), jede in drei Stufen: Hinweis,
 Ansatz, vollständige Lösung.
 
-**Die Lösungen hat eine KI geschrieben** (Claude von Anthropic, überwiegend Opus 5.5).
-Sie können Fehler enthalten und sind nicht die offiziellen Musterlösungen.
+Die Lösungen können Fehler enthalten und sind nicht die offiziellen Musterlösungen.
 
 **Aufgabentexte und Originalblätter sind nicht enthalten.** Jede Lösung verlinkt
 das passende Blatt im offiziellen Aufgabenarchiv des Mathematik-Olympiaden e. V.

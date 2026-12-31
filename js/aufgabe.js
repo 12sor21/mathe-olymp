@@ -91,8 +91,8 @@
     var html = '<div class="stages">' +
       '<p class="stages__intro">' +
       'In drei Stufen — so viel aufdecken, wie man wirklich braucht.</p>' +
-      '<p class="stages__ki">Diese Lösung hat eine KI geschrieben (Claude) und kann Fehler enthalten. ' +
-      '<a href="ueber.html#ki">Mehr dazu</a></p>' +
+      '<p class="stages__hinweis">Keine offizielle Musterlösung, Fehler sind möglich. ' +
+      '<a href="impressum.html#kontakt">Fehler melden</a></p>' +
       stufen.map(function (s) {
         return '<details class="stage" id="stufe-' + s.n + '">' +
           '<summary><span class="stage__step">' + s.n + '</span>' +

@@ -279,7 +279,7 @@
       '<div class="worklist__items">' + arbeiten.map(function (w) { return B.arbeitZeile(w); }).join('') + '</div>' +
       '<p class="small muted worklist__foot">' +
         '„Aufgaben“ öffnet das Blatt im offiziellen Archiv des Mathematik-Olympiaden e.&nbsp;V. ' +
-        'Alle Blätter stehen auf der Seite <a href="arbeiten.html">Aufgabenblätter</a>.' +
+        'Alle Blätter stehen auf der Seite <a href="arbeiten.html">Aufgaben</a>.' +
       '</p></section>';
   }
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mathe Olymp — Lösungen zur Mathematik-Olympiade</title>
-<meta name="description" content="Ausführliche, von einer KI geschriebene Lösungen zu Aufgaben der deutschen Mathematik-Olympiade für Klasse 11 und 12 ab der 48. Olympiade, in drei Stufen.">
+<meta name="description" content="Ausführliche Lösungen zu Aufgaben der deutschen Mathematik-Olympiade für Klasse 11 und 12 ab der 48. Olympiade, in drei Stufen.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 3 48 48'><style>path{fill:%231b2f6e}@media(prefers-color-scheme:dark){path{fill:%23e9ecf6}}</style><path d='M3 46 V14 H11 L24 35.5 L37 14 H45 V46 H37 V27.6 L24 46 L11 27.6 V46 Z'/><circle cx='24' cy='16.95' r='7.4' fill='%23cf9527'/></svg>">
 <link rel="stylesheet" href="vendor/latin-modern/latin-modern.css">
@@ -27,9 +27,9 @@
     <nav class="nav" aria-label="Hauptnavigation">
       <a class="nav__link" href="index.html">Start</a>
       <a class="nav__link" href="aufgaben.html">Lösungen</a>
-      <a class="nav__link" href="arbeiten.html">Aufgabenblätter</a>
-      <a class="nav__link" href="runden.html">Die vier Runden</a>
-      <a class="nav__link" href="ueber.html">Über</a>
+      <a class="nav__link" href="arbeiten.html">Aufgaben</a>
+      <a class="nav__link" href="runden.html">Runden</a>
+      <a class="nav__link" href="ueber.html">Über uns</a>
     </nav>
 
     <div class="header-tools">
@@ -52,38 +52,29 @@
 
   <!-- ======================================================== Einstieg -->
   <section class="hero">
-    <div class="wrap hero__grid">
-      <div>
-        <h1>Lösungen zur Mathematik-Olympiade</h1>
-        <p class="lead">
-          Ausführlich erklärt, für Klasse 11 und 12. Jede Lösung hat drei Stufen:
-          erst ein Hinweis, dann der Ansatz, zuletzt der ganze Beweis. Die
-          Aufgabe selbst öffnet sich per Link im offiziellen Archiv.
-        </p>
-        <form class="hero__search" action="aufgaben.html" method="get" role="search">
-          <input type="hidden" name="v" value="liste">
-          <div class="search">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>
-            </svg>
-            <input type="search" name="q" data-suche placeholder="Nummer, Titel oder Thema"
-                   aria-label="Lösungen durchsuchen" autocomplete="off">
-            <kbd>/</kbd>
-          </div>
-          <button class="btn btn--primary" type="submit">Suchen</button>
-        </form>
-        <p class="hero__facts">
-          Lösungen zu 484 Aufgaben aus 18 Olympiaden, MO&nbsp;48 bis MO&nbsp;65.
-          <a href="aufgaben.html">Alle Lösungen ansehen</a>
-        </p>
-        <p class="hero__facts">
-          Geschrieben hat sie eine KI, überwiegend Claude Opus&nbsp;5.5. Sie können
-          Fehler enthalten. <a href="ueber.html#ki">Mehr dazu</a>
-        </p>
-      </div>
-
-      <!-- Eine Lösung aus data/aufgaben.js; die Nummer steht in data-blatt. -->
-      <article class="sheet" data-blatt="561245" aria-label="Beispiel aus der Sammlung" hidden></article>
+    <div class="wrap">
+      <h1>Lösungen zur Mathematik-Olympiade</h1>
+      <p class="lead">
+        Ausführlich erklärt, für Klasse 11 und 12. Jede Lösung hat drei Stufen:
+        erst ein Hinweis, dann der Ansatz, zuletzt der ganze Beweis. Die
+        Aufgabe selbst öffnet sich per Link im offiziellen Archiv.
+      </p>
+      <form class="hero__search" action="aufgaben.html" method="get" role="search">
+        <input type="hidden" name="v" value="liste">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>
+          </svg>
+          <input type="search" name="q" data-suche placeholder="Nummer, Titel oder Thema"
+                 aria-label="Lösungen durchsuchen" autocomplete="off">
+          <kbd>/</kbd>
+        </div>
+        <button class="btn btn--primary" type="submit">Suchen</button>
+      </form>
+      <p class="hero__facts">
+        Lösungen zu 484 Aufgaben aus 18 Olympiaden, MO&nbsp;48 bis MO&nbsp;65.
+        <a href="aufgaben.html">Alle Lösungen ansehen</a>
+      </p>
     </div>
   </section>
 
@@ -166,7 +157,7 @@
           <dd><span class="mo-nr"><span class="g-o">65</span><span class="g-k">12</span><span class="g-r">1</span><span class="g-a">1</span></span>
             zerfällt in Olympiade, Klasse, Runde und Aufgabe. <a href="runden.html#nummern">So liest man sie</a></dd></div>
         <div><dt>Zum Ausdrucken</dt>
-          <dd>Jede Lösung druckt sauber mit allen drei Stufen. Das passende Blatt dazu findet sich unter <a href="arbeiten.html">Aufgabenblätter</a>.</dd></div>
+          <dd>Jede Lösung druckt sauber mit allen drei Stufen. Das passende Blatt dazu findet sich unter <a href="arbeiten.html">Aufgaben</a>.</dd></div>
       </dl>
     </div>
   </section>
@@ -194,14 +185,14 @@
     </a>
         <p class="footer-about">
           Lösungen zu Aufgaben der deutschen Mathematik-Olympiade,
-          Klassenstufen 11 und 12, <a href="ueber.html#ki">geschrieben von einer KI</a>.
+          Klassenstufen 11 und 12.
         </p>
       </div>
       <div>
         <h2>Lösungen</h2>
         <ul>
           <li><a href="aufgaben.html">Alle Lösungen</a></li>
-          <li><a href="arbeiten.html">Aufgabenblätter</a></li>
+          <li><a href="arbeiten.html">Aufgaben</a></li>
           <li><a href="aufgaben.html?runden=1&amp;v=liste">Schulrunde</a></li>
           <li><a href="aufgaben.html?runden=2&amp;v=liste">Regionalrunde</a></li>
           <li><a href="aufgaben.html?runden=3&amp;v=liste">Landesrunde</a></li>
@@ -211,7 +202,7 @@
       <div>
         <h2>Verstehen</h2>
         <ul>
-          <li><a href="runden.html">Die vier Runden</a></li>
+          <li><a href="runden.html">Runden</a></li>
           <li><a href="runden.html#nummern">Das Nummernsystem</a></li>
           <li><a href="runden.html#klassenstufen">Klassenstufen</a></li>
         </ul>
@@ -219,7 +210,7 @@
       <div>
         <h2>Projekt</h2>
         <ul>
-          <li><a href="ueber.html">Über die Seite</a></li>
+          <li><a href="ueber.html">Über uns</a></li>
           <li><a href="ueber.html#name">Woher der Name kommt</a></li>
           <li><a href="ueber.html#rechte">Rechte &amp; Quellen</a></li>
           <li><a href="impressum.html">Impressum</a></li>
@@ -240,30 +231,10 @@
 <script src="data/aufgaben.js"></script>
 <script src="js/data.js"></script>
 <script>
-/* Beispielblatt im Einstieg und „Aus der neuesten Olympiade" aus den Daten. */
+/* „Aus der neuesten Olympiade" aus den Daten. */
 window.MO.laden().then(function (d) {
   var B = window.MO;
   if (!d.aufgaben.length) return;
-
-  var blatt = document.querySelector('[data-blatt]');
-  var a = B.findeAufgabe(blatt.dataset.blatt) || d.aufgaben[0];
-  var ziel = 'aufgabe.html?nr=' + encodeURIComponent(a.nummer);
-  var stufen = [['Hinweis', a.hinweis, 'ein kurzer Tipp'],
-                ['Ansatz', a.ansatz, 'die Idee ohne Rechnung'],
-                ['Vollständige Lösung', a.loesung, 'der ganze Beweis']];
-  blatt.innerHTML =
-    '<div class="sheet__head">' + B.moNummer(a.nummer) +
-      '<span class="badge" data-runde="' + a.runde + '">' + B.esc(B.rundeInfo(a.runde).name) + '</span></div>' +
-    '<div class="sheet__body"><h2>' + B.esc(a.titel) + '</h2>' +
-      '<p>Die Aufgabe steht im offiziellen Archiv: <a href="' + B.esc(B.blattUrl(B.arbeitVon(a))) +
-      '" target="_blank" rel="noopener">Aufgabenblatt öffnen (PDF)</a>. Hier geht es in drei Stufen zur Lösung.</p></div>' +
-    '<ol class="sheet__steps">' + stufen.map(function (s, i) {
-      return s[1] ? '<li><a href="' + ziel + '#stufe-' + (i + 1) + '"><b>' + (i + 1) + '</b>' + s[0] +
-        '<span>' + s[2] + '</span></a></li>' : '';
-    }).join('') + '</ol>' +
-    '<a class="sheet__more" href="' + ziel + '">Lösung öffnen</a>';
-  blatt.removeAttribute('hidden');
-  B.renderMath(blatt);
 
   document.querySelector('[data-neu]').innerHTML = d.aufgaben.slice().sort(function (x, y) {
     return String(y.nummer).localeCompare(String(x.nummer));
